@@ -1,0 +1,3 @@
+# Verification plan
+
+Run npm test for the independent strict rectangle oracle (four plates, two directions, 64 odd probes each), invalid points, default exact path and reversal. The Playwright browser suite is test-only and pinned; it uses an existing Chrome binary. For 320,390,768,1440 widths and both motion preferences, load every route and artwork, verify actual native SVG isPointInFill with the displayed rule, exact default path, sample dot, counts, draft keyboard controls, touch Apply, Undo, Reset, archive preset and 404. Check no document horizontal overflow or page error. Workflow deploys only after verification. CodeQL is separate and includes JS full extractor opt-in. Do not claim hosted results before successful workflows.
