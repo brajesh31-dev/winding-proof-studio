@@ -1,0 +1,3 @@
+# Accessibility
+
+Native select/checkbox/ranges and buttons have visible labels. Keyboard users can move sliders with arrows or Home/End, toggle reversal with Space, and apply without a pointer. Focus indicators use contrasting outlines. Text receipts identify counts and inside/outside without relying on color. SVGs have descriptive accessible names; the sample circle is purely visual. Skip link, clear document landmarks and responsive typography are included. Reduced-motion preference disables transitions and smooth scrolling. The fixture checks actual controls and narrow document overflow; these checks do not establish comprehensive WCAG conformance.
