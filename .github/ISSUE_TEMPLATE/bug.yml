@@ -1,0 +1,16 @@
+name: Bug report
+description: Report reproducible layout or interaction behavior
+title: "[Bug]: "
+body:
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps and input settings
+    validations:
+      required: true
+  - type: textarea
+    id: results
+    attributes:
+      label: Expected and observed results
+    validations:
+      required: true
