@@ -1,0 +1,3 @@
+# Provenance
+
+Winding Proof Studio is a fictional educational graphic portfolio. All vector geometry, illustrations, source and wording are independently authored. The W3C SVG 2 painting and fill-rule specification (https://www.w3.org/TR/SVG/latest/painting.html) is a conceptual technical reference. The official Framer Offscreen listing (https://www.framer.com/marketplace/templates/offscreen/) informed broad typography/spacing/image hierarchy only. No marketplace asset, template implementation, external font, audio or other third-party content is included. No license grant or package release is asserted here.
