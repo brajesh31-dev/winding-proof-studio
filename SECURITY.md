@@ -1,0 +1,3 @@
+# Security
+
+This static fictional studio processes no real sensitive information. Its only query parameter is a fixed plate key validated with Object.hasOwn. Do not include credentials or personal data in bug reports. Use GitHub private vulnerability reporting if available; otherwise request a private contact through a neutral issue, withholding exploit detail. Browser controls support bounded values, and renderer sets textContent and known SVG attributes, not arbitrary HTML. No third-party runtime, external asset, persistence or network submission. Review workflow and test dependency updates before merge.
